@@ -1,0 +1,3139 @@
+{
+  "root": "kernel",
+  "children": [
+    {
+      "name": "bpf",
+      "type": "directory",
+      "path": "bpf",
+      "children": [
+        {
+          "name": "preload",
+          "type": "directory",
+          "path": "bpf/preload",
+          "children": [
+            {
+              "name": "iterators",
+              "type": "directory",
+              "path": "bpf/preload/iterators",
+              "children": [
+                {
+                  "name": "iterators.bpf.c",
+                  "type": "file",
+                  "path": "bpf/preload/iterators/iterators.bpf.c"
+                },
+                {
+                  "name": "iterators.lskel-big-endian.h",
+                  "type": "file",
+                  "path": "bpf/preload/iterators/iterators.lskel-big-endian.h"
+                },
+                {
+                  "name": "iterators.lskel-little-endian.h",
+                  "type": "file",
+                  "path": "bpf/preload/iterators/iterators.lskel-little-endian.h"
+                },
+                {
+                  "name": "Makefile",
+                  "type": "file",
+                  "path": "bpf/preload/iterators/Makefile"
+                },
+                {
+                  "name": "README",
+                  "type": "file",
+                  "path": "bpf/preload/iterators/README"
+                }
+              ]
+            },
+            {
+              "name": "bpf_preload_kern.c",
+              "type": "file",
+              "path": "bpf/preload/bpf_preload_kern.c"
+            },
+            {
+              "name": "bpf_preload.h",
+              "type": "file",
+              "path": "bpf/preload/bpf_preload.h"
+            },
+            {
+              "name": "Kconfig",
+              "type": "file",
+              "path": "bpf/preload/Kconfig"
+            },
+            {
+              "name": "Makefile",
+              "type": "file",
+              "path": "bpf/preload/Makefile"
+            }
+          ]
+        },
+        {
+          "name": "arena.c",
+          "type": "file",
+          "path": "bpf/arena.c"
+        },
+        {
+          "name": "arraymap.c",
+          "type": "file",
+          "path": "bpf/arraymap.c"
+        },
+        {
+          "name": "bloom_filter.c",
+          "type": "file",
+          "path": "bpf/bloom_filter.c"
+        },
+        {
+          "name": "bpf_cgrp_storage.c",
+          "type": "file",
+          "path": "bpf/bpf_cgrp_storage.c"
+        },
+        {
+          "name": "bpf_inode_storage.c",
+          "type": "file",
+          "path": "bpf/bpf_inode_storage.c"
+        },
+        {
+          "name": "bpf_iter.c",
+          "type": "file",
+          "path": "bpf/bpf_iter.c"
+        },
+        {
+          "name": "bpf_local_storage.c",
+          "type": "file",
+          "path": "bpf/bpf_local_storage.c"
+        },
+        {
+          "name": "bpf_log2l.c",
+          "type": "file",
+          "path": "bpf/bpf_log2l.c"
+        },
+        {
+          "name": "bpf_lru_list.c",
+          "type": "file",
+          "path": "bpf/bpf_lru_list.c"
+        },
+        {
+          "name": "bpf_lru_list.h",
+          "type": "file",
+          "path": "bpf/bpf_lru_list.h"
+        },
+        {
+          "name": "bpf_lsm.c",
+          "type": "file",
+          "path": "bpf/bpf_lsm.c"
+        },
+        {
+          "name": "bpf_struct_ops.c",
+          "type": "file",
+          "path": "bpf/bpf_struct_ops.c"
+        },
+        {
+          "name": "bpf_task_storage.c",
+          "type": "file",
+          "path": "bpf/bpf_task_storage.c"
+        },
+        {
+          "name": "btf.c",
+          "type": "file",
+          "path": "bpf/btf.c"
+        },
+        {
+          "name": "cgroup_iter.c",
+          "type": "file",
+          "path": "bpf/cgroup_iter.c"
+        },
+        {
+          "name": "cgroup.c",
+          "type": "file",
+          "path": "bpf/cgroup.c"
+        },
+        {
+          "name": "core.c",
+          "type": "file",
+          "path": "bpf/core.c"
+        },
+        {
+          "name": "cpumap.c",
+          "type": "file",
+          "path": "bpf/cpumap.c"
+        },
+        {
+          "name": "cpumask.c",
+          "type": "file",
+          "path": "bpf/cpumask.c"
+        },
+        {
+          "name": "crypto.c",
+          "type": "file",
+          "path": "bpf/crypto.c"
+        },
+        {
+          "name": "devmap.c",
+          "type": "file",
+          "path": "bpf/devmap.c"
+        },
+        {
+          "name": "disasm.c",
+          "type": "file",
+          "path": "bpf/disasm.c"
+        },
+        {
+          "name": "disasm.h",
+          "type": "file",
+          "path": "bpf/disasm.h"
+        },
+        {
+          "name": "dispatcher.c",
+          "type": "file",
+          "path": "bpf/dispatcher.c"
+        },
+        {
+          "name": "hashtab.c",
+          "type": "file",
+          "path": "bpf/hashtab.c"
+        },
+        {
+          "name": "helpers.c",
+          "type": "file",
+          "path": "bpf/helpers.c"
+        },
+        {
+          "name": "inode.c",
+          "type": "file",
+          "path": "bpf/inode.c"
+        },
+        {
+          "name": "Kconfig",
+          "type": "file",
+          "path": "bpf/Kconfig"
+        },
+        {
+          "name": "kmem_cache_iter.c",
+          "type": "file",
+          "path": "bpf/kmem_cache_iter.c"
+        },
+        {
+          "name": "link_iter.c",
+          "type": "file",
+          "path": "bpf/link_iter.c"
+        },
+        {
+          "name": "local_storage.c",
+          "type": "file",
+          "path": "bpf/local_storage.c"
+        },
+        {
+          "name": "log.c",
+          "type": "file",
+          "path": "bpf/log.c"
+        },
+        {
+          "name": "lpm_trie.c",
+          "type": "file",
+          "path": "bpf/lpm_trie.c"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "bpf/Makefile"
+        },
+        {
+          "name": "map_in_map.c",
+          "type": "file",
+          "path": "bpf/map_in_map.c"
+        },
+        {
+          "name": "map_in_map.h",
+          "type": "file",
+          "path": "bpf/map_in_map.h"
+        },
+        {
+          "name": "map_iter.c",
+          "type": "file",
+          "path": "bpf/map_iter.c"
+        },
+        {
+          "name": "memalloc.c",
+          "type": "file",
+          "path": "bpf/memalloc.c"
+        },
+        {
+          "name": "mmap_unlock_work.h",
+          "type": "file",
+          "path": "bpf/mmap_unlock_work.h"
+        },
+        {
+          "name": "mprog.c",
+          "type": "file",
+          "path": "bpf/mprog.c"
+        },
+        {
+          "name": "net_namespace.c",
+          "type": "file",
+          "path": "bpf/net_namespace.c"
+        },
+        {
+          "name": "offload.c",
+          "type": "file",
+          "path": "bpf/offload.c"
+        },
+        {
+          "name": "percpu_freelist.c",
+          "type": "file",
+          "path": "bpf/percpu_freelist.c"
+        },
+        {
+          "name": "percpu_freelist.h",
+          "type": "file",
+          "path": "bpf/percpu_freelist.h"
+        },
+        {
+          "name": "prog_iter.c",
+          "type": "file",
+          "path": "bpf/prog_iter.c"
+        },
+        {
+          "name": "queue_stack_maps.c",
+          "type": "file",
+          "path": "bpf/queue_stack_maps.c"
+        },
+        {
+          "name": "reuseport_array.c",
+          "type": "file",
+          "path": "bpf/reuseport_array.c"
+        },
+        {
+          "name": "ringbuf.c",
+          "type": "file",
+          "path": "bpf/ringbuf.c"
+        },
+        {
+          "name": "stackmap.c",
+          "type": "file",
+          "path": "bpf/stackmap.c"
+        },
+        {
+          "name": "syscall.c",
+          "type": "file",
+          "path": "bpf/syscall.c"
+        },
+        {
+          "name": "sysfs_btf.c",
+          "type": "file",
+          "path": "bpf/sysfs_btf.c"
+        },
+        {
+          "name": "task_iter.c",
+          "type": "file",
+          "path": "bpf/task_iter.c"
+        },
+        {
+          "name": "tcx.c",
+          "type": "file",
+          "path": "bpf/tcx.c"
+        },
+        {
+          "name": "tnum.c",
+          "type": "file",
+          "path": "bpf/tnum.c"
+        },
+        {
+          "name": "token.c",
+          "type": "file",
+          "path": "bpf/token.c"
+        },
+        {
+          "name": "trampoline.c",
+          "type": "file",
+          "path": "bpf/trampoline.c"
+        },
+        {
+          "name": "verifier.c",
+          "type": "file",
+          "path": "bpf/verifier.c"
+        }
+      ]
+    },
+    {
+      "name": "cgroup",
+      "type": "directory",
+      "path": "cgroup",
+      "children": [
+        {
+          "name": "cgroup-internal.h",
+          "type": "file",
+          "path": "cgroup/cgroup-internal.h"
+        },
+        {
+          "name": "cgroup-v1.c",
+          "type": "file",
+          "path": "cgroup/cgroup-v1.c"
+        },
+        {
+          "name": "cgroup.c",
+          "type": "file",
+          "path": "cgroup/cgroup.c"
+        },
+        {
+          "name": "cpuset.c",
+          "type": "file",
+          "path": "cgroup/cpuset.c"
+        },
+        {
+          "name": "debug.c",
+          "type": "file",
+          "path": "cgroup/debug.c"
+        },
+        {
+          "name": "dmem.c",
+          "type": "file",
+          "path": "cgroup/dmem.c"
+        },
+        {
+          "name": "freezer.c",
+          "type": "file",
+          "path": "cgroup/freezer.c"
+        },
+        {
+          "name": "legacy_freezer.c",
+          "type": "file",
+          "path": "cgroup/legacy_freezer.c"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "cgroup/Makefile"
+        },
+        {
+          "name": "misc.c",
+          "type": "file",
+          "path": "cgroup/misc.c"
+        },
+        {
+          "name": "namespace.c",
+          "type": "file",
+          "path": "cgroup/namespace.c"
+        },
+        {
+          "name": "pids.c",
+          "type": "file",
+          "path": "cgroup/pids.c"
+        },
+        {
+          "name": "rdma.c",
+          "type": "file",
+          "path": "cgroup/rdma.c"
+        },
+        {
+          "name": "rstat.c",
+          "type": "file",
+          "path": "cgroup/rstat.c"
+        }
+      ]
+    },
+    {
+      "name": "configs",
+      "type": "directory",
+      "path": "configs",
+      "children": [
+        {
+          "name": "debug.config",
+          "type": "file",
+          "path": "configs/debug.config"
+        },
+        {
+          "name": "hardening.config",
+          "type": "file",
+          "path": "configs/hardening.config"
+        },
+        {
+          "name": "kvm_guest.config",
+          "type": "file",
+          "path": "configs/kvm_guest.config"
+        },
+        {
+          "name": "nopm.config",
+          "type": "file",
+          "path": "configs/nopm.config"
+        },
+        {
+          "name": "rust.config",
+          "type": "file",
+          "path": "configs/rust.config"
+        },
+        {
+          "name": "tiny-base.config",
+          "type": "file",
+          "path": "configs/tiny-base.config"
+        },
+        {
+          "name": "tiny.config",
+          "type": "file",
+          "path": "configs/tiny.config"
+        },
+        {
+          "name": "x86_debug.config",
+          "type": "file",
+          "path": "configs/x86_debug.config"
+        },
+        {
+          "name": "xen.config",
+          "type": "file",
+          "path": "configs/xen.config"
+        }
+      ]
+    },
+    {
+      "name": "debug",
+      "type": "directory",
+      "path": "debug",
+      "children": [
+        {
+          "name": "kdb",
+          "type": "directory",
+          "path": "debug/kdb",
+          "children": [
+            {
+              "name": "kdb_bp.c",
+              "type": "file",
+              "path": "debug/kdb/kdb_bp.c"
+            },
+            {
+              "name": "kdb_bt.c",
+              "type": "file",
+              "path": "debug/kdb/kdb_bt.c"
+            },
+            {
+              "name": "kdb_cmds",
+              "type": "file",
+              "path": "debug/kdb/kdb_cmds"
+            },
+            {
+              "name": "kdb_debugger.c",
+              "type": "file",
+              "path": "debug/kdb/kdb_debugger.c"
+            },
+            {
+              "name": "kdb_io.c",
+              "type": "file",
+              "path": "debug/kdb/kdb_io.c"
+            },
+            {
+              "name": "kdb_keyboard.c",
+              "type": "file",
+              "path": "debug/kdb/kdb_keyboard.c"
+            },
+            {
+              "name": "kdb_main.c",
+              "type": "file",
+              "path": "debug/kdb/kdb_main.c"
+            },
+            {
+              "name": "kdb_private.h",
+              "type": "file",
+              "path": "debug/kdb/kdb_private.h"
+            },
+            {
+              "name": "kdb_support.c",
+              "type": "file",
+              "path": "debug/kdb/kdb_support.c"
+            },
+            {
+              "name": "Makefile",
+              "type": "file",
+              "path": "debug/kdb/Makefile"
+            }
+          ]
+        },
+        {
+          "name": "debug_core.c",
+          "type": "file",
+          "path": "debug/debug_core.c"
+        },
+        {
+          "name": "debug_core.h",
+          "type": "file",
+          "path": "debug/debug_core.h"
+        },
+        {
+          "name": "gdbstub.c",
+          "type": "file",
+          "path": "debug/gdbstub.c"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "debug/Makefile"
+        }
+      ]
+    },
+    {
+      "name": "dma",
+      "type": "directory",
+      "path": "dma",
+      "children": [
+        {
+          "name": "coherent.c",
+          "type": "file",
+          "path": "dma/coherent.c"
+        },
+        {
+          "name": "contiguous.c",
+          "type": "file",
+          "path": "dma/contiguous.c"
+        },
+        {
+          "name": "debug.c",
+          "type": "file",
+          "path": "dma/debug.c"
+        },
+        {
+          "name": "debug.h",
+          "type": "file",
+          "path": "dma/debug.h"
+        },
+        {
+          "name": "direct.c",
+          "type": "file",
+          "path": "dma/direct.c"
+        },
+        {
+          "name": "direct.h",
+          "type": "file",
+          "path": "dma/direct.h"
+        },
+        {
+          "name": "dummy.c",
+          "type": "file",
+          "path": "dma/dummy.c"
+        },
+        {
+          "name": "Kconfig",
+          "type": "file",
+          "path": "dma/Kconfig"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "dma/Makefile"
+        },
+        {
+          "name": "map_benchmark.c",
+          "type": "file",
+          "path": "dma/map_benchmark.c"
+        },
+        {
+          "name": "mapping.c",
+          "type": "file",
+          "path": "dma/mapping.c"
+        },
+        {
+          "name": "ops_helpers.c",
+          "type": "file",
+          "path": "dma/ops_helpers.c"
+        },
+        {
+          "name": "pool.c",
+          "type": "file",
+          "path": "dma/pool.c"
+        },
+        {
+          "name": "remap.c",
+          "type": "file",
+          "path": "dma/remap.c"
+        },
+        {
+          "name": "swiotlb.c",
+          "type": "file",
+          "path": "dma/swiotlb.c"
+        }
+      ]
+    },
+    {
+      "name": "entry",
+      "type": "directory",
+      "path": "entry",
+      "children": [
+        {
+          "name": "common.c",
+          "type": "file",
+          "path": "entry/common.c"
+        },
+        {
+          "name": "common.h",
+          "type": "file",
+          "path": "entry/common.h"
+        },
+        {
+          "name": "kvm.c",
+          "type": "file",
+          "path": "entry/kvm.c"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "entry/Makefile"
+        },
+        {
+          "name": "syscall_user_dispatch.c",
+          "type": "file",
+          "path": "entry/syscall_user_dispatch.c"
+        }
+      ]
+    },
+    {
+      "name": "events",
+      "type": "directory",
+      "path": "events",
+      "children": [
+        {
+          "name": "callchain.c",
+          "type": "file",
+          "path": "events/callchain.c"
+        },
+        {
+          "name": "core.c",
+          "type": "file",
+          "path": "events/core.c"
+        },
+        {
+          "name": "hw_breakpoint_test.c",
+          "type": "file",
+          "path": "events/hw_breakpoint_test.c"
+        },
+        {
+          "name": "hw_breakpoint.c",
+          "type": "file",
+          "path": "events/hw_breakpoint.c"
+        },
+        {
+          "name": "internal.h",
+          "type": "file",
+          "path": "events/internal.h"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "events/Makefile"
+        },
+        {
+          "name": "ring_buffer.c",
+          "type": "file",
+          "path": "events/ring_buffer.c"
+        },
+        {
+          "name": "uprobes.c",
+          "type": "file",
+          "path": "events/uprobes.c"
+        }
+      ]
+    },
+    {
+      "name": "futex",
+      "type": "directory",
+      "path": "futex",
+      "children": [
+        {
+          "name": "core.c",
+          "type": "file",
+          "path": "futex/core.c"
+        },
+        {
+          "name": "futex.h",
+          "type": "file",
+          "path": "futex/futex.h"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "futex/Makefile"
+        },
+        {
+          "name": "pi.c",
+          "type": "file",
+          "path": "futex/pi.c"
+        },
+        {
+          "name": "requeue.c",
+          "type": "file",
+          "path": "futex/requeue.c"
+        },
+        {
+          "name": "syscalls.c",
+          "type": "file",
+          "path": "futex/syscalls.c"
+        },
+        {
+          "name": "waitwake.c",
+          "type": "file",
+          "path": "futex/waitwake.c"
+        }
+      ]
+    },
+    {
+      "name": "gcov",
+      "type": "directory",
+      "path": "gcov",
+      "children": [
+        {
+          "name": "base.c",
+          "type": "file",
+          "path": "gcov/base.c"
+        },
+        {
+          "name": "clang.c",
+          "type": "file",
+          "path": "gcov/clang.c"
+        },
+        {
+          "name": "fs.c",
+          "type": "file",
+          "path": "gcov/fs.c"
+        },
+        {
+          "name": "gcc_4_7.c",
+          "type": "file",
+          "path": "gcov/gcc_4_7.c"
+        },
+        {
+          "name": "gcc_base.c",
+          "type": "file",
+          "path": "gcov/gcc_base.c"
+        },
+        {
+          "name": "gcov.h",
+          "type": "file",
+          "path": "gcov/gcov.h"
+        },
+        {
+          "name": "Kconfig",
+          "type": "file",
+          "path": "gcov/Kconfig"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "gcov/Makefile"
+        }
+      ]
+    },
+    {
+      "name": "irq",
+      "type": "directory",
+      "path": "irq",
+      "children": [
+        {
+          "name": "affinity.c",
+          "type": "file",
+          "path": "irq/affinity.c"
+        },
+        {
+          "name": "autoprobe.c",
+          "type": "file",
+          "path": "irq/autoprobe.c"
+        },
+        {
+          "name": "chip.c",
+          "type": "file",
+          "path": "irq/chip.c"
+        },
+        {
+          "name": "cpuhotplug.c",
+          "type": "file",
+          "path": "irq/cpuhotplug.c"
+        },
+        {
+          "name": "debug.h",
+          "type": "file",
+          "path": "irq/debug.h"
+        },
+        {
+          "name": "debugfs.c",
+          "type": "file",
+          "path": "irq/debugfs.c"
+        },
+        {
+          "name": "devres.c",
+          "type": "file",
+          "path": "irq/devres.c"
+        },
+        {
+          "name": "dummychip.c",
+          "type": "file",
+          "path": "irq/dummychip.c"
+        },
+        {
+          "name": "generic-chip.c",
+          "type": "file",
+          "path": "irq/generic-chip.c"
+        },
+        {
+          "name": "handle.c",
+          "type": "file",
+          "path": "irq/handle.c"
+        },
+        {
+          "name": "internals.h",
+          "type": "file",
+          "path": "irq/internals.h"
+        },
+        {
+          "name": "ipi-mux.c",
+          "type": "file",
+          "path": "irq/ipi-mux.c"
+        },
+        {
+          "name": "ipi.c",
+          "type": "file",
+          "path": "irq/ipi.c"
+        },
+        {
+          "name": "irq_sim.c",
+          "type": "file",
+          "path": "irq/irq_sim.c"
+        },
+        {
+          "name": "irqdesc.c",
+          "type": "file",
+          "path": "irq/irqdesc.c"
+        },
+        {
+          "name": "irqdomain.c",
+          "type": "file",
+          "path": "irq/irqdomain.c"
+        },
+        {
+          "name": "Kconfig",
+          "type": "file",
+          "path": "irq/Kconfig"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "irq/Makefile"
+        },
+        {
+          "name": "manage.c",
+          "type": "file",
+          "path": "irq/manage.c"
+        },
+        {
+          "name": "matrix.c",
+          "type": "file",
+          "path": "irq/matrix.c"
+        },
+        {
+          "name": "migration.c",
+          "type": "file",
+          "path": "irq/migration.c"
+        },
+        {
+          "name": "msi.c",
+          "type": "file",
+          "path": "irq/msi.c"
+        },
+        {
+          "name": "pm.c",
+          "type": "file",
+          "path": "irq/pm.c"
+        },
+        {
+          "name": "proc.c",
+          "type": "file",
+          "path": "irq/proc.c"
+        },
+        {
+          "name": "resend.c",
+          "type": "file",
+          "path": "irq/resend.c"
+        },
+        {
+          "name": "settings.h",
+          "type": "file",
+          "path": "irq/settings.h"
+        },
+        {
+          "name": "spurious.c",
+          "type": "file",
+          "path": "irq/spurious.c"
+        },
+        {
+          "name": "timings.c",
+          "type": "file",
+          "path": "irq/timings.c"
+        }
+      ]
+    },
+    {
+      "name": "kcsan",
+      "type": "directory",
+      "path": "kcsan",
+      "children": [
+        {
+          "name": ".kunitconfig",
+          "type": "file",
+          "path": "kcsan/.kunitconfig"
+        },
+        {
+          "name": "core.c",
+          "type": "file",
+          "path": "kcsan/core.c"
+        },
+        {
+          "name": "debugfs.c",
+          "type": "file",
+          "path": "kcsan/debugfs.c"
+        },
+        {
+          "name": "encoding.h",
+          "type": "file",
+          "path": "kcsan/encoding.h"
+        },
+        {
+          "name": "kcsan_test.c",
+          "type": "file",
+          "path": "kcsan/kcsan_test.c"
+        },
+        {
+          "name": "kcsan.h",
+          "type": "file",
+          "path": "kcsan/kcsan.h"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "kcsan/Makefile"
+        },
+        {
+          "name": "permissive.h",
+          "type": "file",
+          "path": "kcsan/permissive.h"
+        },
+        {
+          "name": "report.c",
+          "type": "file",
+          "path": "kcsan/report.c"
+        },
+        {
+          "name": "selftest.c",
+          "type": "file",
+          "path": "kcsan/selftest.c"
+        }
+      ]
+    },
+    {
+      "name": "livepatch",
+      "type": "directory",
+      "path": "livepatch",
+      "children": [
+        {
+          "name": "core.c",
+          "type": "file",
+          "path": "livepatch/core.c"
+        },
+        {
+          "name": "core.h",
+          "type": "file",
+          "path": "livepatch/core.h"
+        },
+        {
+          "name": "Kconfig",
+          "type": "file",
+          "path": "livepatch/Kconfig"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "livepatch/Makefile"
+        },
+        {
+          "name": "patch.c",
+          "type": "file",
+          "path": "livepatch/patch.c"
+        },
+        {
+          "name": "patch.h",
+          "type": "file",
+          "path": "livepatch/patch.h"
+        },
+        {
+          "name": "shadow.c",
+          "type": "file",
+          "path": "livepatch/shadow.c"
+        },
+        {
+          "name": "state.c",
+          "type": "file",
+          "path": "livepatch/state.c"
+        },
+        {
+          "name": "state.h",
+          "type": "file",
+          "path": "livepatch/state.h"
+        },
+        {
+          "name": "transition.c",
+          "type": "file",
+          "path": "livepatch/transition.c"
+        },
+        {
+          "name": "transition.h",
+          "type": "file",
+          "path": "livepatch/transition.h"
+        }
+      ]
+    },
+    {
+      "name": "locking",
+      "type": "directory",
+      "path": "locking",
+      "children": [
+        {
+          "name": "irqflag-debug.c",
+          "type": "file",
+          "path": "locking/irqflag-debug.c"
+        },
+        {
+          "name": "lock_events_list.h",
+          "type": "file",
+          "path": "locking/lock_events_list.h"
+        },
+        {
+          "name": "lock_events.c",
+          "type": "file",
+          "path": "locking/lock_events.c"
+        },
+        {
+          "name": "lock_events.h",
+          "type": "file",
+          "path": "locking/lock_events.h"
+        },
+        {
+          "name": "lockdep_internals.h",
+          "type": "file",
+          "path": "locking/lockdep_internals.h"
+        },
+        {
+          "name": "lockdep_proc.c",
+          "type": "file",
+          "path": "locking/lockdep_proc.c"
+        },
+        {
+          "name": "lockdep_states.h",
+          "type": "file",
+          "path": "locking/lockdep_states.h"
+        },
+        {
+          "name": "lockdep.c",
+          "type": "file",
+          "path": "locking/lockdep.c"
+        },
+        {
+          "name": "locktorture.c",
+          "type": "file",
+          "path": "locking/locktorture.c"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "locking/Makefile"
+        },
+        {
+          "name": "mcs_spinlock.h",
+          "type": "file",
+          "path": "locking/mcs_spinlock.h"
+        },
+        {
+          "name": "mutex-debug.c",
+          "type": "file",
+          "path": "locking/mutex-debug.c"
+        },
+        {
+          "name": "mutex.c",
+          "type": "file",
+          "path": "locking/mutex.c"
+        },
+        {
+          "name": "mutex.h",
+          "type": "file",
+          "path": "locking/mutex.h"
+        },
+        {
+          "name": "osq_lock.c",
+          "type": "file",
+          "path": "locking/osq_lock.c"
+        },
+        {
+          "name": "percpu-rwsem.c",
+          "type": "file",
+          "path": "locking/percpu-rwsem.c"
+        },
+        {
+          "name": "qrwlock.c",
+          "type": "file",
+          "path": "locking/qrwlock.c"
+        },
+        {
+          "name": "qspinlock_paravirt.h",
+          "type": "file",
+          "path": "locking/qspinlock_paravirt.h"
+        },
+        {
+          "name": "qspinlock_stat.h",
+          "type": "file",
+          "path": "locking/qspinlock_stat.h"
+        },
+        {
+          "name": "qspinlock.c",
+          "type": "file",
+          "path": "locking/qspinlock.c"
+        },
+        {
+          "name": "rtmutex_api.c",
+          "type": "file",
+          "path": "locking/rtmutex_api.c"
+        },
+        {
+          "name": "rtmutex_common.h",
+          "type": "file",
+          "path": "locking/rtmutex_common.h"
+        },
+        {
+          "name": "rtmutex.c",
+          "type": "file",
+          "path": "locking/rtmutex.c"
+        },
+        {
+          "name": "rwbase_rt.c",
+          "type": "file",
+          "path": "locking/rwbase_rt.c"
+        },
+        {
+          "name": "rwsem.c",
+          "type": "file",
+          "path": "locking/rwsem.c"
+        },
+        {
+          "name": "semaphore.c",
+          "type": "file",
+          "path": "locking/semaphore.c"
+        },
+        {
+          "name": "spinlock_debug.c",
+          "type": "file",
+          "path": "locking/spinlock_debug.c"
+        },
+        {
+          "name": "spinlock_rt.c",
+          "type": "file",
+          "path": "locking/spinlock_rt.c"
+        },
+        {
+          "name": "spinlock.c",
+          "type": "file",
+          "path": "locking/spinlock.c"
+        },
+        {
+          "name": "test-ww_mutex.c",
+          "type": "file",
+          "path": "locking/test-ww_mutex.c"
+        },
+        {
+          "name": "ww_mutex.h",
+          "type": "file",
+          "path": "locking/ww_mutex.h"
+        },
+        {
+          "name": "ww_rt_mutex.c",
+          "type": "file",
+          "path": "locking/ww_rt_mutex.c"
+        }
+      ]
+    },
+    {
+      "name": "module",
+      "type": "directory",
+      "path": "module",
+      "children": [
+        {
+          "name": "debug_kmemleak.c",
+          "type": "file",
+          "path": "module/debug_kmemleak.c"
+        },
+        {
+          "name": "decompress.c",
+          "type": "file",
+          "path": "module/decompress.c"
+        },
+        {
+          "name": "dups.c",
+          "type": "file",
+          "path": "module/dups.c"
+        },
+        {
+          "name": "internal.h",
+          "type": "file",
+          "path": "module/internal.h"
+        },
+        {
+          "name": "kallsyms.c",
+          "type": "file",
+          "path": "module/kallsyms.c"
+        },
+        {
+          "name": "Kconfig",
+          "type": "file",
+          "path": "module/Kconfig"
+        },
+        {
+          "name": "kdb.c",
+          "type": "file",
+          "path": "module/kdb.c"
+        },
+        {
+          "name": "kmod.c",
+          "type": "file",
+          "path": "module/kmod.c"
+        },
+        {
+          "name": "livepatch.c",
+          "type": "file",
+          "path": "module/livepatch.c"
+        },
+        {
+          "name": "main.c",
+          "type": "file",
+          "path": "module/main.c"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "module/Makefile"
+        },
+        {
+          "name": "procfs.c",
+          "type": "file",
+          "path": "module/procfs.c"
+        },
+        {
+          "name": "signing.c",
+          "type": "file",
+          "path": "module/signing.c"
+        },
+        {
+          "name": "stats.c",
+          "type": "file",
+          "path": "module/stats.c"
+        },
+        {
+          "name": "strict_rwx.c",
+          "type": "file",
+          "path": "module/strict_rwx.c"
+        },
+        {
+          "name": "sysfs.c",
+          "type": "file",
+          "path": "module/sysfs.c"
+        },
+        {
+          "name": "tracking.c",
+          "type": "file",
+          "path": "module/tracking.c"
+        },
+        {
+          "name": "tree_lookup.c",
+          "type": "file",
+          "path": "module/tree_lookup.c"
+        },
+        {
+          "name": "version.c",
+          "type": "file",
+          "path": "module/version.c"
+        }
+      ]
+    },
+    {
+      "name": "power",
+      "type": "directory",
+      "path": "power",
+      "children": [
+        {
+          "name": "autosleep.c",
+          "type": "file",
+          "path": "power/autosleep.c"
+        },
+        {
+          "name": "console.c",
+          "type": "file",
+          "path": "power/console.c"
+        },
+        {
+          "name": "energy_model.c",
+          "type": "file",
+          "path": "power/energy_model.c"
+        },
+        {
+          "name": "hibernate.c",
+          "type": "file",
+          "path": "power/hibernate.c"
+        },
+        {
+          "name": "Kconfig",
+          "type": "file",
+          "path": "power/Kconfig"
+        },
+        {
+          "name": "main.c",
+          "type": "file",
+          "path": "power/main.c"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "power/Makefile"
+        },
+        {
+          "name": "power.h",
+          "type": "file",
+          "path": "power/power.h"
+        },
+        {
+          "name": "poweroff.c",
+          "type": "file",
+          "path": "power/poweroff.c"
+        },
+        {
+          "name": "process.c",
+          "type": "file",
+          "path": "power/process.c"
+        },
+        {
+          "name": "qos.c",
+          "type": "file",
+          "path": "power/qos.c"
+        },
+        {
+          "name": "snapshot.c",
+          "type": "file",
+          "path": "power/snapshot.c"
+        },
+        {
+          "name": "suspend_test.c",
+          "type": "file",
+          "path": "power/suspend_test.c"
+        },
+        {
+          "name": "suspend.c",
+          "type": "file",
+          "path": "power/suspend.c"
+        },
+        {
+          "name": "swap.c",
+          "type": "file",
+          "path": "power/swap.c"
+        },
+        {
+          "name": "user.c",
+          "type": "file",
+          "path": "power/user.c"
+        },
+        {
+          "name": "wakelock.c",
+          "type": "file",
+          "path": "power/wakelock.c"
+        }
+      ]
+    },
+    {
+      "name": "printk",
+      "type": "directory",
+      "path": "printk",
+      "children": [
+        {
+          "name": "braille.c",
+          "type": "file",
+          "path": "printk/braille.c"
+        },
+        {
+          "name": "braille.h",
+          "type": "file",
+          "path": "printk/braille.h"
+        },
+        {
+          "name": "console_cmdline.h",
+          "type": "file",
+          "path": "printk/console_cmdline.h"
+        },
+        {
+          "name": "index.c",
+          "type": "file",
+          "path": "printk/index.c"
+        },
+        {
+          "name": "internal.h",
+          "type": "file",
+          "path": "printk/internal.h"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "printk/Makefile"
+        },
+        {
+          "name": "nbcon.c",
+          "type": "file",
+          "path": "printk/nbcon.c"
+        },
+        {
+          "name": "printk_ringbuffer.c",
+          "type": "file",
+          "path": "printk/printk_ringbuffer.c"
+        },
+        {
+          "name": "printk_ringbuffer.h",
+          "type": "file",
+          "path": "printk/printk_ringbuffer.h"
+        },
+        {
+          "name": "printk_safe.c",
+          "type": "file",
+          "path": "printk/printk_safe.c"
+        },
+        {
+          "name": "printk.c",
+          "type": "file",
+          "path": "printk/printk.c"
+        },
+        {
+          "name": "sysctl.c",
+          "type": "file",
+          "path": "printk/sysctl.c"
+        }
+      ]
+    },
+    {
+      "name": "rcu",
+      "type": "directory",
+      "path": "rcu",
+      "children": [
+        {
+          "name": "Kconfig",
+          "type": "file",
+          "path": "rcu/Kconfig"
+        },
+        {
+          "name": "Kconfig.debug",
+          "type": "file",
+          "path": "rcu/Kconfig.debug"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "rcu/Makefile"
+        },
+        {
+          "name": "rcu_segcblist.c",
+          "type": "file",
+          "path": "rcu/rcu_segcblist.c"
+        },
+        {
+          "name": "rcu_segcblist.h",
+          "type": "file",
+          "path": "rcu/rcu_segcblist.h"
+        },
+        {
+          "name": "rcu.h",
+          "type": "file",
+          "path": "rcu/rcu.h"
+        },
+        {
+          "name": "rcuscale.c",
+          "type": "file",
+          "path": "rcu/rcuscale.c"
+        },
+        {
+          "name": "rcutorture.c",
+          "type": "file",
+          "path": "rcu/rcutorture.c"
+        },
+        {
+          "name": "refscale.c",
+          "type": "file",
+          "path": "rcu/refscale.c"
+        },
+        {
+          "name": "srcutiny.c",
+          "type": "file",
+          "path": "rcu/srcutiny.c"
+        },
+        {
+          "name": "srcutree.c",
+          "type": "file",
+          "path": "rcu/srcutree.c"
+        },
+        {
+          "name": "sync.c",
+          "type": "file",
+          "path": "rcu/sync.c"
+        },
+        {
+          "name": "tasks.h",
+          "type": "file",
+          "path": "rcu/tasks.h"
+        },
+        {
+          "name": "tiny.c",
+          "type": "file",
+          "path": "rcu/tiny.c"
+        },
+        {
+          "name": "tree_exp.h",
+          "type": "file",
+          "path": "rcu/tree_exp.h"
+        },
+        {
+          "name": "tree_nocb.h",
+          "type": "file",
+          "path": "rcu/tree_nocb.h"
+        },
+        {
+          "name": "tree_plugin.h",
+          "type": "file",
+          "path": "rcu/tree_plugin.h"
+        },
+        {
+          "name": "tree_stall.h",
+          "type": "file",
+          "path": "rcu/tree_stall.h"
+        },
+        {
+          "name": "tree.c",
+          "type": "file",
+          "path": "rcu/tree.c"
+        },
+        {
+          "name": "tree.h",
+          "type": "file",
+          "path": "rcu/tree.h"
+        },
+        {
+          "name": "update.c",
+          "type": "file",
+          "path": "rcu/update.c"
+        }
+      ]
+    },
+    {
+      "name": "sched",
+      "type": "directory",
+      "path": "sched",
+      "children": [
+        {
+          "name": "autogroup.c",
+          "type": "file",
+          "path": "sched/autogroup.c"
+        },
+        {
+          "name": "autogroup.h",
+          "type": "file",
+          "path": "sched/autogroup.h"
+        },
+        {
+          "name": "build_policy.c",
+          "type": "file",
+          "path": "sched/build_policy.c"
+        },
+        {
+          "name": "build_utility.c",
+          "type": "file",
+          "path": "sched/build_utility.c"
+        },
+        {
+          "name": "clock.c",
+          "type": "file",
+          "path": "sched/clock.c"
+        },
+        {
+          "name": "completion.c",
+          "type": "file",
+          "path": "sched/completion.c"
+        },
+        {
+          "name": "core_sched.c",
+          "type": "file",
+          "path": "sched/core_sched.c"
+        },
+        {
+          "name": "core.c",
+          "type": "file",
+          "path": "sched/core.c"
+        },
+        {
+          "name": "cpuacct.c",
+          "type": "file",
+          "path": "sched/cpuacct.c"
+        },
+        {
+          "name": "cpudeadline.c",
+          "type": "file",
+          "path": "sched/cpudeadline.c"
+        },
+        {
+          "name": "cpudeadline.h",
+          "type": "file",
+          "path": "sched/cpudeadline.h"
+        },
+        {
+          "name": "cpufreq_schedutil.c",
+          "type": "file",
+          "path": "sched/cpufreq_schedutil.c"
+        },
+        {
+          "name": "cpufreq.c",
+          "type": "file",
+          "path": "sched/cpufreq.c"
+        },
+        {
+          "name": "cpupri.c",
+          "type": "file",
+          "path": "sched/cpupri.c"
+        },
+        {
+          "name": "cpupri.h",
+          "type": "file",
+          "path": "sched/cpupri.h"
+        },
+        {
+          "name": "cputime.c",
+          "type": "file",
+          "path": "sched/cputime.c"
+        },
+        {
+          "name": "deadline.c",
+          "type": "file",
+          "path": "sched/deadline.c"
+        },
+        {
+          "name": "debug.c",
+          "type": "file",
+          "path": "sched/debug.c"
+        },
+        {
+          "name": "ext.c",
+          "type": "file",
+          "path": "sched/ext.c"
+        },
+        {
+          "name": "ext.h",
+          "type": "file",
+          "path": "sched/ext.h"
+        },
+        {
+          "name": "fair.c",
+          "type": "file",
+          "path": "sched/fair.c"
+        },
+        {
+          "name": "features.h",
+          "type": "file",
+          "path": "sched/features.h"
+        },
+        {
+          "name": "idle.c",
+          "type": "file",
+          "path": "sched/idle.c"
+        },
+        {
+          "name": "isolation.c",
+          "type": "file",
+          "path": "sched/isolation.c"
+        },
+        {
+          "name": "loadavg.c",
+          "type": "file",
+          "path": "sched/loadavg.c"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "sched/Makefile"
+        },
+        {
+          "name": "membarrier.c",
+          "type": "file",
+          "path": "sched/membarrier.c"
+        },
+        {
+          "name": "pelt.c",
+          "type": "file",
+          "path": "sched/pelt.c"
+        },
+        {
+          "name": "pelt.h",
+          "type": "file",
+          "path": "sched/pelt.h"
+        },
+        {
+          "name": "psi.c",
+          "type": "file",
+          "path": "sched/psi.c"
+        },
+        {
+          "name": "rt.c",
+          "type": "file",
+          "path": "sched/rt.c"
+        },
+        {
+          "name": "sched-pelt.h",
+          "type": "file",
+          "path": "sched/sched-pelt.h"
+        },
+        {
+          "name": "sched.h",
+          "type": "file",
+          "path": "sched/sched.h"
+        },
+        {
+          "name": "smp.h",
+          "type": "file",
+          "path": "sched/smp.h"
+        },
+        {
+          "name": "stats.c",
+          "type": "file",
+          "path": "sched/stats.c"
+        },
+        {
+          "name": "stats.h",
+          "type": "file",
+          "path": "sched/stats.h"
+        },
+        {
+          "name": "stop_task.c",
+          "type": "file",
+          "path": "sched/stop_task.c"
+        },
+        {
+          "name": "swait.c",
+          "type": "file",
+          "path": "sched/swait.c"
+        },
+        {
+          "name": "syscalls.c",
+          "type": "file",
+          "path": "sched/syscalls.c"
+        },
+        {
+          "name": "topology.c",
+          "type": "file",
+          "path": "sched/topology.c"
+        },
+        {
+          "name": "wait_bit.c",
+          "type": "file",
+          "path": "sched/wait_bit.c"
+        },
+        {
+          "name": "wait.c",
+          "type": "file",
+          "path": "sched/wait.c"
+        }
+      ]
+    },
+    {
+      "name": "time",
+      "type": "directory",
+      "path": "time",
+      "children": [
+        {
+          "name": "alarmtimer.c",
+          "type": "file",
+          "path": "time/alarmtimer.c"
+        },
+        {
+          "name": "clockevents.c",
+          "type": "file",
+          "path": "time/clockevents.c"
+        },
+        {
+          "name": "clocksource-wdtest.c",
+          "type": "file",
+          "path": "time/clocksource-wdtest.c"
+        },
+        {
+          "name": "clocksource.c",
+          "type": "file",
+          "path": "time/clocksource.c"
+        },
+        {
+          "name": "hrtimer.c",
+          "type": "file",
+          "path": "time/hrtimer.c"
+        },
+        {
+          "name": "itimer.c",
+          "type": "file",
+          "path": "time/itimer.c"
+        },
+        {
+          "name": "jiffies.c",
+          "type": "file",
+          "path": "time/jiffies.c"
+        },
+        {
+          "name": "Kconfig",
+          "type": "file",
+          "path": "time/Kconfig"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "time/Makefile"
+        },
+        {
+          "name": "namespace.c",
+          "type": "file",
+          "path": "time/namespace.c"
+        },
+        {
+          "name": "ntp_internal.h",
+          "type": "file",
+          "path": "time/ntp_internal.h"
+        },
+        {
+          "name": "ntp.c",
+          "type": "file",
+          "path": "time/ntp.c"
+        },
+        {
+          "name": "posix-clock.c",
+          "type": "file",
+          "path": "time/posix-clock.c"
+        },
+        {
+          "name": "posix-cpu-timers.c",
+          "type": "file",
+          "path": "time/posix-cpu-timers.c"
+        },
+        {
+          "name": "posix-stubs.c",
+          "type": "file",
+          "path": "time/posix-stubs.c"
+        },
+        {
+          "name": "posix-timers.c",
+          "type": "file",
+          "path": "time/posix-timers.c"
+        },
+        {
+          "name": "posix-timers.h",
+          "type": "file",
+          "path": "time/posix-timers.h"
+        },
+        {
+          "name": "sched_clock.c",
+          "type": "file",
+          "path": "time/sched_clock.c"
+        },
+        {
+          "name": "test_udelay.c",
+          "type": "file",
+          "path": "time/test_udelay.c"
+        },
+        {
+          "name": "tick-broadcast-hrtimer.c",
+          "type": "file",
+          "path": "time/tick-broadcast-hrtimer.c"
+        },
+        {
+          "name": "tick-broadcast.c",
+          "type": "file",
+          "path": "time/tick-broadcast.c"
+        },
+        {
+          "name": "tick-common.c",
+          "type": "file",
+          "path": "time/tick-common.c"
+        },
+        {
+          "name": "tick-internal.h",
+          "type": "file",
+          "path": "time/tick-internal.h"
+        },
+        {
+          "name": "tick-legacy.c",
+          "type": "file",
+          "path": "time/tick-legacy.c"
+        },
+        {
+          "name": "tick-oneshot.c",
+          "type": "file",
+          "path": "time/tick-oneshot.c"
+        },
+        {
+          "name": "tick-sched.c",
+          "type": "file",
+          "path": "time/tick-sched.c"
+        },
+        {
+          "name": "tick-sched.h",
+          "type": "file",
+          "path": "time/tick-sched.h"
+        },
+        {
+          "name": "time_test.c",
+          "type": "file",
+          "path": "time/time_test.c"
+        },
+        {
+          "name": "time.c",
+          "type": "file",
+          "path": "time/time.c"
+        },
+        {
+          "name": "timeconst.bc",
+          "type": "file",
+          "path": "time/timeconst.bc"
+        },
+        {
+          "name": "timeconv.c",
+          "type": "file",
+          "path": "time/timeconv.c"
+        },
+        {
+          "name": "timecounter.c",
+          "type": "file",
+          "path": "time/timecounter.c"
+        },
+        {
+          "name": "timekeeping_debug.c",
+          "type": "file",
+          "path": "time/timekeeping_debug.c"
+        },
+        {
+          "name": "timekeeping_internal.h",
+          "type": "file",
+          "path": "time/timekeeping_internal.h"
+        },
+        {
+          "name": "timekeeping.c",
+          "type": "file",
+          "path": "time/timekeeping.c"
+        },
+        {
+          "name": "timekeeping.h",
+          "type": "file",
+          "path": "time/timekeeping.h"
+        },
+        {
+          "name": "timer_list.c",
+          "type": "file",
+          "path": "time/timer_list.c"
+        },
+        {
+          "name": "timer.c",
+          "type": "file",
+          "path": "time/timer.c"
+        },
+        {
+          "name": "vsyscall.c",
+          "type": "file",
+          "path": "time/vsyscall.c"
+        }
+      ]
+    },
+    {
+      "name": "trace",
+      "type": "directory",
+      "path": "trace",
+      "children": [
+        {
+          "name": "rv",
+          "type": "directory",
+          "path": "trace/rv",
+          "children": [
+            {
+              "name": "monitors",
+              "type": "directory",
+              "path": "trace/rv/monitors",
+              "children": [
+                {
+                  "name": "wip",
+                  "type": "directory",
+                  "path": "trace/rv/monitors/wip",
+                  "children": [
+                    {
+                      "name": "wip.c",
+                      "type": "file",
+                      "path": "trace/rv/monitors/wip/wip.c"
+                    },
+                    {
+                      "name": "wip.h",
+                      "type": "file",
+                      "path": "trace/rv/monitors/wip/wip.h"
+                    }
+                  ]
+                },
+                {
+                  "name": "wwnr",
+                  "type": "directory",
+                  "path": "trace/rv/monitors/wwnr",
+                  "children": [
+                    {
+                      "name": "wwnr.c",
+                      "type": "file",
+                      "path": "trace/rv/monitors/wwnr/wwnr.c"
+                    },
+                    {
+                      "name": "wwnr.h",
+                      "type": "file",
+                      "path": "trace/rv/monitors/wwnr/wwnr.h"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Kconfig",
+              "type": "file",
+              "path": "trace/rv/Kconfig"
+            },
+            {
+              "name": "Makefile",
+              "type": "file",
+              "path": "trace/rv/Makefile"
+            },
+            {
+              "name": "reactor_panic.c",
+              "type": "file",
+              "path": "trace/rv/reactor_panic.c"
+            },
+            {
+              "name": "reactor_printk.c",
+              "type": "file",
+              "path": "trace/rv/reactor_printk.c"
+            },
+            {
+              "name": "rv_reactors.c",
+              "type": "file",
+              "path": "trace/rv/rv_reactors.c"
+            },
+            {
+              "name": "rv.c",
+              "type": "file",
+              "path": "trace/rv/rv.c"
+            },
+            {
+              "name": "rv.h",
+              "type": "file",
+              "path": "trace/rv/rv.h"
+            }
+          ]
+        },
+        {
+          "name": "blktrace.c",
+          "type": "file",
+          "path": "trace/blktrace.c"
+        },
+        {
+          "name": "bpf_trace.c",
+          "type": "file",
+          "path": "trace/bpf_trace.c"
+        },
+        {
+          "name": "bpf_trace.h",
+          "type": "file",
+          "path": "trace/bpf_trace.h"
+        },
+        {
+          "name": "error_report-traces.c",
+          "type": "file",
+          "path": "trace/error_report-traces.c"
+        },
+        {
+          "name": "fgraph.c",
+          "type": "file",
+          "path": "trace/fgraph.c"
+        },
+        {
+          "name": "fprobe.c",
+          "type": "file",
+          "path": "trace/fprobe.c"
+        },
+        {
+          "name": "ftrace_internal.h",
+          "type": "file",
+          "path": "trace/ftrace_internal.h"
+        },
+        {
+          "name": "ftrace.c",
+          "type": "file",
+          "path": "trace/ftrace.c"
+        },
+        {
+          "name": "Kconfig",
+          "type": "file",
+          "path": "trace/Kconfig"
+        },
+        {
+          "name": "kprobe_event_gen_test.c",
+          "type": "file",
+          "path": "trace/kprobe_event_gen_test.c"
+        },
+        {
+          "name": "Makefile",
+          "type": "file",
+          "path": "trace/Makefile"
+        },
+        {
+          "name": "pid_list.c",
+          "type": "file",
+          "path": "trace/pid_list.c"
+        },
+        {
+          "name": "pid_list.h",
+          "type": "file",
+          "path": "trace/pid_list.h"
+        },
+        {
+          "name": "power-traces.c",
+          "type": "file",
+          "path": "trace/power-traces.c"
+        },
+        {
+          "name": "preemptirq_delay_test.c",
+          "type": "file",
+          "path": "trace/preemptirq_delay_test.c"
+        },
+        {
+          "name": "rethook.c",
+          "type": "file",
+          "path": "trace/rethook.c"
+        },
+        {
+          "name": "ring_buffer_benchmark.c",
+          "type": "file",
+          "path": "trace/ring_buffer_benchmark.c"
+        },
+        {
+          "name": "ring_buffer.c",
+          "type": "file",
+          "path": "trace/ring_buffer.c"
+        },
+        {
+          "name": "rpm-traces.c",
+          "type": "file",
+          "path": "trace/rpm-traces.c"
+        },
+        {
+          "name": "synth_event_gen_test.c",
+          "type": "file",
+          "path": "trace/synth_event_gen_test.c"
+        },
+        {
+          "name": "trace_benchmark.c",
+          "type": "file",
+          "path": "trace/trace_benchmark.c"
+        },
+        {
+          "name": "trace_benchmark.h",
+          "type": "file",
+          "path": "trace/trace_benchmark.h"
+        },
+        {
+          "name": "trace_boot.c",
+          "type": "file",
+          "path": "trace/trace_boot.c"
+        },
+        {
+          "name": "trace_branch.c",
+          "type": "file",
+          "path": "trace/trace_branch.c"
+        },
+        {
+          "name": "trace_btf.c",
+          "type": "file",
+          "path": "trace/trace_btf.c"
+        },
+        {
+          "name": "trace_btf.h",
+          "type": "file",
+          "path": "trace/trace_btf.h"
+        },
+        {
+          "name": "trace_clock.c",
+          "type": "file",
+          "path": "trace/trace_clock.c"
+        },
+        {
+          "name": "trace_dynevent.c",
+          "type": "file",
+          "path": "trace/trace_dynevent.c"
+        },
+        {
+          "name": "trace_dynevent.h",
+          "type": "file",
+          "path": "trace/trace_dynevent.h"
+        },
+        {
+          "name": "trace_entries.h",
+          "type": "file",
+          "path": "trace/trace_entries.h"
+        },
+        {
+          "name": "trace_eprobe.c",
+          "type": "file",
+          "path": "trace/trace_eprobe.c"
+        },
+        {
+          "name": "trace_event_perf.c",
+          "type": "file",
+          "path": "trace/trace_event_perf.c"
+        },
+        {
+          "name": "trace_events_filter_test.h",
+          "type": "file",
+          "path": "trace/trace_events_filter_test.h"
+        },
+        {
+          "name": "trace_events_filter.c",
+          "type": "file",
+          "path": "trace/trace_events_filter.c"
+        },
+        {
+          "name": "trace_events_hist.c",
+          "type": "file",
+          "path": "trace/trace_events_hist.c"
+        },
+        {
+          "name": "trace_events_inject.c",
+          "type": "file",
+          "path": "trace/trace_events_inject.c"
+        },
+        {
+          "name": "trace_events_synth.c",
+          "type": "file",
+          "path": "trace/trace_events_synth.c"
+        },
+        {
+          "name": "trace_events_trigger.c",
+          "type": "file",
+          "path": "trace/trace_events_trigger.c"
+        },
+        {
+          "name": "trace_events_user.c",
+          "type": "file",
+          "path": "trace/trace_events_user.c"
+        },
+        {
+          "name": "trace_events.c",
+          "type": "file",
+          "path": "trace/trace_events.c"
+        },
+        {
+          "name": "trace_export.c",
+          "type": "file",
+          "path": "trace/trace_export.c"
+        },
+        {
+          "name": "trace_fprobe.c",
+          "type": "file",
+          "path": "trace/trace_fprobe.c"
+        },
+        {
+          "name": "trace_functions_graph.c",
+          "type": "file",
+          "path": "trace/trace_functions_graph.c"
+        },
+        {
+          "name": "trace_functions.c",
+          "type": "file",
+          "path": "trace/trace_functions.c"
+        },
+        {
+          "name": "trace_hwlat.c",
+          "type": "file",
+          "path": "trace/trace_hwlat.c"
+        },
+        {
+          "name": "trace_irqsoff.c",
+          "type": "file",
+          "path": "trace/trace_irqsoff.c"
+        },
+        {
+          "name": "trace_kdb.c",
+          "type": "file",
+          "path": "trace/trace_kdb.c"
+        },
+        {
+          "name": "trace_kprobe_selftest.c",
+          "type": "file",
+          "path": "trace/trace_kprobe_selftest.c"
+        },
+        {
+          "name": "trace_kprobe_selftest.h",
+          "type": "file",
+          "path": "trace/trace_kprobe_selftest.h"
+        },
+        {
+          "name": "trace_kprobe.c",
+          "type": "file",
+          "path": "trace/trace_kprobe.c"
+        },
+        {
+          "name": "trace_mmiotrace.c",
+          "type": "file",
+          "path": "trace/trace_mmiotrace.c"
+        },
+        {
+          "name": "trace_nop.c",
+          "type": "file",
+          "path": "trace/trace_nop.c"
+        },
+        {
+          "name": "trace_osnoise.c",
+          "type": "file",
+          "path": "trace/trace_osnoise.c"
+        },
+        {
+          "name": "trace_output.c",
+          "type": "file",
+          "path": "trace/trace_output.c"
+        },
+        {
+          "name": "trace_output.h",
+          "type": "file",
+          "path": "trace/trace_output.h"
+        },
+        {
+          "name": "trace_preemptirq.c",
+          "type": "file",
+          "path": "trace/trace_preemptirq.c"
+        },
+        {
+          "name": "trace_printk.c",
+          "type": "file",
+          "path": "trace/trace_printk.c"
+        },
+        {
+          "name": "trace_probe_kernel.h",
+          "type": "file",
+          "path": "trace/trace_probe_kernel.h"
+        },
+        {
+          "name": "trace_probe_tmpl.h",
+          "type": "file",
+          "path": "trace/trace_probe_tmpl.h"
+        },
+        {
+          "name": "trace_probe.c",
+          "type": "file",
+          "path": "trace/trace_probe.c"
+        },
+        {
+          "name": "trace_probe.h",
+          "type": "file",
+          "path": "trace/trace_probe.h"
+        },
+        {
+          "name": "trace_recursion_record.c",
+          "type": "file",
+          "path": "trace/trace_recursion_record.c"
+        },
+        {
+          "name": "trace_sched_switch.c",
+          "type": "file",
+          "path": "trace/trace_sched_switch.c"
+        },
+        {
+          "name": "trace_sched_wakeup.c",
+          "type": "file",
+          "path": "trace/trace_sched_wakeup.c"
+        },
+        {
+          "name": "trace_selftest_dynamic.c",
+          "type": "file",
+          "path": "trace/trace_selftest_dynamic.c"
+        },
+        {
+          "name": "trace_selftest.c",
+          "type": "file",
+          "path": "trace/trace_selftest.c"
+        },
+        {
+          "name": "trace_seq.c",
+          "type": "file",
+          "path": "trace/trace_seq.c"
+        },
+        {
+          "name": "trace_stack.c",
+          "type": "file",
+          "path": "trace/trace_stack.c"
+        },
+        {
+          "name": "trace_stat.c",
+          "type": "file",
+          "path": "trace/trace_stat.c"
+        },
+        {
+          "name": "trace_stat.h",
+          "type": "file",
+          "path": "trace/trace_stat.h"
+        },
+        {
+          "name": "trace_synth.h",
+          "type": "file",
+          "path": "trace/trace_synth.h"
+        },
+        {
+          "name": "trace_syscalls.c",
+          "type": "file",
+          "path": "trace/trace_syscalls.c"
+        },
+        {
+          "name": "trace_uprobe.c",
+          "type": "file",
+          "path": "trace/trace_uprobe.c"
+        },
+        {
+          "name": "trace.c",
+          "type": "file",
+          "path": "trace/trace.c"
+        },
+        {
+          "name": "trace.h",
+          "type": "file",
+          "path": "trace/trace.h"
+        },
+        {
+          "name": "tracing_map.c",
+          "type": "file",
+          "path": "trace/tracing_map.c"
+        },
+        {
+          "name": "tracing_map.h",
+          "type": "file",
+          "path": "trace/tracing_map.h"
+        }
+      ]
+    },
+    {
+      "name": "acct.c",
+      "type": "file",
+      "path": "acct.c"
+    },
+    {
+      "name": "ascii_logo.c",
+      "type": "file",
+      "path": "ascii_logo.c"
+    },
+    {
+      "name": "async.c",
+      "type": "file",
+      "path": "async.c"
+    },
+    {
+      "name": "audit_fsnotify.c",
+      "type": "file",
+      "path": "audit_fsnotify.c"
+    },
+    {
+      "name": "audit_tree.c",
+      "type": "file",
+      "path": "audit_tree.c"
+    },
+    {
+      "name": "audit_watch.c",
+      "type": "file",
+      "path": "audit_watch.c"
+    },
+    {
+      "name": "audit.c",
+      "type": "file",
+      "path": "audit.c"
+    },
+    {
+      "name": "audit.h",
+      "type": "file",
+      "path": "audit.h"
+    },
+    {
+      "name": "auditfilter.c",
+      "type": "file",
+      "path": "auditfilter.c"
+    },
+    {
+      "name": "auditsc.c",
+      "type": "file",
+      "path": "auditsc.c"
+    },
+    {
+      "name": "backtracetest.c",
+      "type": "file",
+      "path": "backtracetest.c"
+    },
+    {
+      "name": "bounds.c",
+      "type": "file",
+      "path": "bounds.c"
+    },
+    {
+      "name": "capability.c",
+      "type": "file",
+      "path": "capability.c"
+    },
+    {
+      "name": "cfi.c",
+      "type": "file",
+      "path": "cfi.c"
+    },
+    {
+      "name": "compat.c",
+      "type": "file",
+      "path": "compat.c"
+    },
+    {
+      "name": "configs.c",
+      "type": "file",
+      "path": "configs.c"
+    },
+    {
+      "name": "context_tracking.c",
+      "type": "file",
+      "path": "context_tracking.c"
+    },
+    {
+      "name": "cpu_pm.c",
+      "type": "file",
+      "path": "cpu_pm.c"
+    },
+    {
+      "name": "cpu.c",
+      "type": "file",
+      "path": "cpu.c"
+    },
+    {
+      "name": "crash_core.c",
+      "type": "file",
+      "path": "crash_core.c"
+    },
+    {
+      "name": "crash_reserve.c",
+      "type": "file",
+      "path": "crash_reserve.c"
+    },
+    {
+      "name": "cred.c",
+      "type": "file",
+      "path": "cred.c"
+    },
+    {
+      "name": "delayacct.c",
+      "type": "file",
+      "path": "delayacct.c"
+    },
+    {
+      "name": "dma.c",
+      "type": "file",
+      "path": "dma.c"
+    },
+    {
+      "name": "elfcorehdr.c",
+      "type": "file",
+      "path": "elfcorehdr.c"
+    },
+    {
+      "name": "exec_domain.c",
+      "type": "file",
+      "path": "exec_domain.c"
+    },
+    {
+      "name": "exit.c",
+      "type": "file",
+      "path": "exit.c"
+    },
+    {
+      "name": "exit.h",
+      "type": "file",
+      "path": "exit.h"
+    },
+    {
+      "name": "extable.c",
+      "type": "file",
+      "path": "extable.c"
+    },
+    {
+      "name": "fail_function.c",
+      "type": "file",
+      "path": "fail_function.c"
+    },
+    {
+      "name": "fork.c",
+      "type": "file",
+      "path": "fork.c"
+    },
+    {
+      "name": "freezer.c",
+      "type": "file",
+      "path": "freezer.c"
+    },
+    {
+      "name": "gen_kheaders.sh",
+      "type": "file",
+      "path": "gen_kheaders.sh"
+    },
+    {
+      "name": "groups.c",
+      "type": "file",
+      "path": "groups.c"
+    },
+    {
+      "name": "hardware_message.c",
+      "type": "file",
+      "path": "hardware_message.c"
+    },
+    {
+      "name": "hung_task.c",
+      "type": "file",
+      "path": "hung_task.c"
+    },
+    {
+      "name": "iomem.c",
+      "type": "file",
+      "path": "iomem.c"
+    },
+    {
+      "name": "irq_work.c",
+      "type": "file",
+      "path": "irq_work.c"
+    },
+    {
+      "name": "jump_label.c",
+      "type": "file",
+      "path": "jump_label.c"
+    },
+    {
+      "name": "kallsyms_internal.h",
+      "type": "file",
+      "path": "kallsyms_internal.h"
+    },
+    {
+      "name": "kallsyms_selftest.c",
+      "type": "file",
+      "path": "kallsyms_selftest.c"
+    },
+    {
+      "name": "kallsyms_selftest.h",
+      "type": "file",
+      "path": "kallsyms_selftest.h"
+    },
+    {
+      "name": "kallsyms.c",
+      "type": "file",
+      "path": "kallsyms.c"
+    },
+    {
+      "name": "kcmp.c",
+      "type": "file",
+      "path": "kcmp.c"
+    },
+    {
+      "name": "Kconfig.freezer",
+      "type": "file",
+      "path": "Kconfig.freezer"
+    },
+    {
+      "name": "Kconfig.hz",
+      "type": "file",
+      "path": "Kconfig.hz"
+    },
+    {
+      "name": "Kconfig.kexec",
+      "type": "file",
+      "path": "Kconfig.kexec"
+    },
+    {
+      "name": "Kconfig.locks",
+      "type": "file",
+      "path": "Kconfig.locks"
+    },
+    {
+      "name": "Kconfig.preempt",
+      "type": "file",
+      "path": "Kconfig.preempt"
+    },
+    {
+      "name": "kcov.c",
+      "type": "file",
+      "path": "kcov.c"
+    },
+    {
+      "name": "kexec_core.c",
+      "type": "file",
+      "path": "kexec_core.c"
+    },
+    {
+      "name": "kexec_elf.c",
+      "type": "file",
+      "path": "kexec_elf.c"
+    },
+    {
+      "name": "kexec_file.c",
+      "type": "file",
+      "path": "kexec_file.c"
+    },
+    {
+      "name": "kexec_handover.c",
+      "type": "file",
+      "path": "kexec_handover.c"
+    },
+    {
+      "name": "kexec_internal.h",
+      "type": "file",
+      "path": "kexec_internal.h"
+    },
+    {
+      "name": "kexec.c",
+      "type": "file",
+      "path": "kexec.c"
+    },
+    {
+      "name": "kheaders.c",
+      "type": "file",
+      "path": "kheaders.c"
+    },
+    {
+      "name": "kprobes.c",
+      "type": "file",
+      "path": "kprobes.c"
+    },
+    {
+      "name": "ksyms_common.c",
+      "type": "file",
+      "path": "ksyms_common.c"
+    },
+    {
+      "name": "ksysfs.c",
+      "type": "file",
+      "path": "ksysfs.c"
+    },
+    {
+      "name": "kthread.c",
+      "type": "file",
+      "path": "kthread.c"
+    },
+    {
+      "name": "latencytop.c",
+      "type": "file",
+      "path": "latencytop.c"
+    },
+    {
+      "name": "machine_t.c",
+      "type": "file",
+      "path": "machine_t.c"
+    },
+    {
+      "name": "Makefile",
+      "type": "file",
+      "path": "Makefile"
+    },
+    {
+      "name": "module_signature.c",
+      "type": "file",
+      "path": "module_signature.c"
+    },
+    {
+      "name": "notifier.c",
+      "type": "file",
+      "path": "notifier.c"
+    },
+    {
+      "name": "nsproxy.c",
+      "type": "file",
+      "path": "nsproxy.c"
+    },
+    {
+      "name": "numa.c",
+      "type": "file",
+      "path": "numa.c"
+    },
+    {
+      "name": "padata.c",
+      "type": "file",
+      "path": "padata.c"
+    },
+    {
+      "name": "panic.c",
+      "type": "file",
+      "path": "panic.c"
+    },
+    {
+      "name": "params.c",
+      "type": "file",
+      "path": "params.c"
+    },
+    {
+      "name": "pid_namespace.c",
+      "type": "file",
+      "path": "pid_namespace.c"
+    },
+    {
+      "name": "pid_sysctl.h",
+      "type": "file",
+      "path": "pid_sysctl.h"
+    },
+    {
+      "name": "pid.c",
+      "type": "file",
+      "path": "pid.c"
+    },
+    {
+      "name": "profile.c",
+      "type": "file",
+      "path": "profile.c"
+    },
+    {
+      "name": "ptrace.c",
+      "type": "file",
+      "path": "ptrace.c"
+    },
+    {
+      "name": "range.c",
+      "type": "file",
+      "path": "range.c"
+    },
+    {
+      "name": "reboot.c",
+      "type": "file",
+      "path": "reboot.c"
+    },
+    {
+      "name": "regset.c",
+      "type": "file",
+      "path": "regset.c"
+    },
+    {
+      "name": "relay.c",
+      "type": "file",
+      "path": "relay.c"
+    },
+    {
+      "name": "resource_kunit.c",
+      "type": "file",
+      "path": "resource_kunit.c"
+    },
+    {
+      "name": "resource.c",
+      "type": "file",
+      "path": "resource.c"
+    },
+    {
+      "name": "rseq.c",
+      "type": "file",
+      "path": "rseq.c"
+    },
+    {
+      "name": "scftorture.c",
+      "type": "file",
+      "path": "scftorture.c"
+    },
+    {
+      "name": "scs.c",
+      "type": "file",
+      "path": "scs.c"
+    },
+    {
+      "name": "seccomp.c",
+      "type": "file",
+      "path": "seccomp.c"
+    },
+    {
+      "name": "signal.c",
+      "type": "file",
+      "path": "signal.c"
+    },
+    {
+      "name": "smp.c",
+      "type": "file",
+      "path": "smp.c"
+    },
+    {
+      "name": "smpboot.c",
+      "type": "file",
+      "path": "smpboot.c"
+    },
+    {
+      "name": "smpboot.h",
+      "type": "file",
+      "path": "smpboot.h"
+    },
+    {
+      "name": "softirq.c",
+      "type": "file",
+      "path": "softirq.c"
+    },
+    {
+      "name": "stackleak.c",
+      "type": "file",
+      "path": "stackleak.c"
+    },
+    {
+      "name": "stacktrace.c",
+      "type": "file",
+      "path": "stacktrace.c"
+    },
+    {
+      "name": "static_call_inline.c",
+      "type": "file",
+      "path": "static_call_inline.c"
+    },
+    {
+      "name": "static_call.c",
+      "type": "file",
+      "path": "static_call.c"
+    },
+    {
+      "name": "stop_machine.c",
+      "type": "file",
+      "path": "stop_machine.c"
+    },
+    {
+      "name": "sys_ni.c",
+      "type": "file",
+      "path": "sys_ni.c"
+    },
+    {
+      "name": "sys.c",
+      "type": "file",
+      "path": "sys.c"
+    },
+    {
+      "name": "sysctl-test.c",
+      "type": "file",
+      "path": "sysctl-test.c"
+    },
+    {
+      "name": "sysctl.c",
+      "type": "file",
+      "path": "sysctl.c"
+    },
+    {
+      "name": "task_work.c",
+      "type": "file",
+      "path": "task_work.c"
+    },
+    {
+      "name": "taskstats.c",
+      "type": "file",
+      "path": "taskstats.c"
+    },
+    {
+      "name": "torture.c",
+      "type": "file",
+      "path": "torture.c"
+    },
+    {
+      "name": "tracepoint.c",
+      "type": "file",
+      "path": "tracepoint.c"
+    },
+    {
+      "name": "tsacct.c",
+      "type": "file",
+      "path": "tsacct.c"
+    },
+    {
+      "name": "ucount.c",
+      "type": "file",
+      "path": "ucount.c"
+    },
+    {
+      "name": "uid16.c",
+      "type": "file",
+      "path": "uid16.c"
+    },
+    {
+      "name": "uid16.h",
+      "type": "file",
+      "path": "uid16.h"
+    },
+    {
+      "name": "umh.c",
+      "type": "file",
+      "path": "umh.c"
+    },
+    {
+      "name": "up.c",
+      "type": "file",
+      "path": "up.c"
+    },
+    {
+      "name": "user_namespace.c",
+      "type": "file",
+      "path": "user_namespace.c"
+    },
+    {
+      "name": "user-return-notifier.c",
+      "type": "file",
+      "path": "user-return-notifier.c"
+    },
+    {
+      "name": "user.c",
+      "type": "file",
+      "path": "user.c"
+    },
+    {
+      "name": "usermode_driver.c",
+      "type": "file",
+      "path": "usermode_driver.c"
+    },
+    {
+      "name": "utsname_sysctl.c",
+      "type": "file",
+      "path": "utsname_sysctl.c"
+    },
+    {
+      "name": "utsname.c",
+      "type": "file",
+      "path": "utsname.c"
+    },
+    {
+      "name": "vhost_task.c",
+      "type": "file",
+      "path": "vhost_task.c"
+    },
+    {
+      "name": "vmcore_info.c",
+      "type": "file",
+      "path": "vmcore_info.c"
+    },
+    {
+      "name": "watch_queue.c",
+      "type": "file",
+      "path": "watch_queue.c"
+    },
+    {
+      "name": "watchdog_buddy.c",
+      "type": "file",
+      "path": "watchdog_buddy.c"
+    },
+    {
+      "name": "watchdog_perf.c",
+      "type": "file",
+      "path": "watchdog_perf.c"
+    },
+    {
+      "name": "watchdog.c",
+      "type": "file",
+      "path": "watchdog.c"
+    },
+    {
+      "name": "workqueue_internal.h",
+      "type": "file",
+      "path": "workqueue_internal.h"
+    },
+    {
+      "name": "workqueue.c",
+      "type": "file",
+      "path": "workqueue.c"
+    }
+  ]
+}
